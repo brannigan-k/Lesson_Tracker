@@ -1,0 +1,30 @@
+name: alunan_work_orders
+description: Instructors Work Order (iOS-first)
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter   # needed for MaterialLocalizations under CupertinoApp
+
+  provider: ^6.1.2
+  http: ^1.2.2
+  intl: ^0.20.2            # <-- upgraded to match flutter_localizations
+  uuid: ^4.4.2
+  google_fonts: ^6.2.1
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  shared_preferences: ^2.2.3
+  cupertino_icons: ^1.0.6
+  # image_picker: ^1.1.2   # uncomment if you use it
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,36 @@
+# ---- Flutter / Dart / IDE ----
+.dart_tool/
+.packages
+.pub/
+build/
+coverage/
+.flutter-plugins
+.flutter-plugins-dependencies
+lib/generated_plugin_registrant.dart
+
+# Android
+android/.gradle/
+**/gradle-wrapper.jar
+**/captures/
+**/local.properties
+**/GeneratedPluginRegistrant.java
+
+# iOS / macOS
+ios/Flutter/.last_build_id
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/Runner/GeneratedPluginRegistrant.*
+macos/Flutter/ephemeral/
+macos/Pods/
+**/DerivedData/
+
+# Windows / Linux (ephemeral)
+windows/flutter/ephemeral/
+linux/flutter/ephemeral/
+
+# IDEs & misc
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
